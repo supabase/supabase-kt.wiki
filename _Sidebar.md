@@ -1,2 +1,2 @@
-- [Installation](/Installation)
-- [Getting started](/Getting_Started.md)
+- [Installation](./Installation)
+- [Getting started](./Getting_Started.md)

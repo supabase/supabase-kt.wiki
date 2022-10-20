@@ -1,6 +1,6 @@
 **Core**
 - [Installation](./Installation)
-- [Getting started](./Getting Started.md)
+- [Getting started](./Getting-Started.md)
 
 **Main Plugins**
 - [GoTrue](./GoTrue.md)

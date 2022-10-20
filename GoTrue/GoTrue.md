@@ -22,7 +22,7 @@ val client = createSupabaseClient {
 ```
 
 ### Features:
-- [Login](https://github.com/supabase-community/supabase-kt/wiki/GoTrue/Login)
+- [Login](https://github.com/supabase-community/supabase-kt/wiki/Login)
 
 ### Feature table
 

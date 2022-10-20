@@ -17,8 +17,7 @@ println(supabaseClient.gotrue.currentAccessToken())
 <p>
 
 <b> To add OAuth support, add this link to the redirect urls in supabase </b>
-
-![img.png](../images/desktop_supabase.png)
+![desktop_supabase](https://user-images.githubusercontent.com/26686035/196949231-d1ba2a23-4848-49de-8320-674a35ec701e.png)
 
 ```kotlin
 suspend fun main() {
@@ -54,7 +53,7 @@ suspend fun main() {
 <p>
  <b> When you set the deep link scheme and host in the supabase deeplink plugin and in the android manifest you have to remember to set the additional redirect url in the subabase auth settings. E.g. if you have supabase as your scheme and login as your host set this to the additional redirect url: </b>
 
-![img.png](./img.png)
+![img](https://user-images.githubusercontent.com/26686035/196949309-125c664d-1e8c-42b0-a6b3-f1505ff49065.png)
 </p>
 
 <blockquote>

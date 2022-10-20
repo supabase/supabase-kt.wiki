@@ -5,6 +5,10 @@ Example:
 val changeFlow: Flow<PostgresAction.Insert> = channel.postgresChangeFlow<PostgresAction.Insert>(schema = "public") {
     table = "test" //only listen for changes in table "test"
 }
+
+changeFlow.collect {
+    println(it.decodeRecord<Message>())
+}
 ```
 
 You can also listen for all changes (not just inserts):

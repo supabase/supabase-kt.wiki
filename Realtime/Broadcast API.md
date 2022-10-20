@@ -1,4 +1,4 @@
-Like the [Postgrest Changes]() the broadcast messages are also received in a flow.
+Like the [Postgrest Changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes) the broadcast messages are also received as a [Flow](https://kotlinlang.org/docs/flow.html).
 
 #### Example:
 
@@ -13,6 +13,10 @@ data class Position(val x: Int, val y: Int)
 
 ```kotlin
 val broadcastFlow: Flow<Position> = channel.broadcastFlow("position")
+
+broadcastFlow.collect {
+    println(it)
+}
 ```
 
 **Broadcast messages**

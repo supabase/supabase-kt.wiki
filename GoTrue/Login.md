@@ -27,20 +27,18 @@ suspend fun main() {
 
         install(GoTrue)
     }
-    scope.launch {
-        client.gotrue.loginWith(Discord) {
-            //optional:
-            onFail = {
-                when (it) {
-                    is OAuthFail.Timeout -> {
-                        println("Timeout")
-                    }
+    client.gotrue.loginWith(Discord) {
+        //optional:
+        onFail = {
+            when (it) {
+                is OAuthFail.Timeout -> {
+                    println("Timeout")
                 }
             }
-            timeout = 50.seconds
-            htmlTitle = "Supabase"
-            htmlText = "Logged in. You may continue in the app."
         }
+        timeout = 50.seconds
+        htmlTitle = "Supabase"
+        htmlText = "Logged in. You may continue in the app."
     }
 }
 ```

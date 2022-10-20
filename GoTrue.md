@@ -1,0 +1,99 @@
+# GoTrue
+
+The GoTrue plugin provides a GoTrue API Client using Kotlin Coroutines and DSLs.
+
+### Installation
+
+```kotlin
+dependencies {
+    implementation("io.github.jan-tennert.supabase:gotrue-kt:VERSION")
+}
+```
+
+Features:
+
+### Feature table
+
+Here you can see the supported features for the corresponding targets:
+
+|               | Login                                            | Signup                                           | Verifying (Signup, Password Reset, Invite) | Logout | Otp |
+|---------------|--------------------------------------------------|--------------------------------------------------|--------------------------------------------|--------|-----|
+| Desktop (JVM) | phone, password, oauth2 via callback http server | phone, password, oauth2 via callback http server | only with token                            | ✅      | ❌   |
+| Android       | phone, password, oauth2 via deeplinks            | phone, password, oauth2 via deeplinks            | token, url via deeplinks                   | ✅      | ✅   |
+| IOS           | 🕐                                               | 🕐                                               | 🕐                                         | 🕐     | 🕐  |
+| Web (JS)      | phone, password, oauth2                          | phone, password, oauth2                          | token, url                                 | ✅      | ✅   |
+
+🕐 = to be implemented \
+❌ = will not be implemented \
+✅ = implemented
+
+Session saving: ✅
+
+
+### Authentication
+
+#### Login with email/phone and password
+
+```kotlin
+supabaseClient.gotrue.loginWith(Email) {
+    email = "example@email.com"
+    password = "12345"
+}
+//with phone:
+supabaseClient.gotrue.loginWith(Phone) {
+    phone = "123456789"
+    password = "12345"
+}
+println(supabaseClient.gotrue.currentAccessToken())
+```
+
+#### Login with OAuth (see platform-specific examples for more information)
+
+```kotlin
+supabaseClient.gotrue.loginWith(Google)
+
+supabaseClient.gotrue.loginWith(Discord)
+
+val customProvider = OAuthProvider("microsoft")
+supabaseClient.gotrue.loginWith(customProvider)
+```
+
+#### Sign up with email/phone and password
+
+```kotlin
+val result = supabaseClient.gotrue.signUpWith(Email) {
+    email = "example@email.com"
+    password = "12345"
+}
+```
+
+#### Send otp to phone/email
+
+```kotlin
+supabaseClient.gotrue.sendOtpTo(Email) {
+    email = "example@email.com"
+    password = "12345"
+}
+```
+
+#### Send recovery email
+
+```kotlin
+supabaseClient.gotrue.sendRecoveryEmail("example@email.com")
+```
+
+#### Verify token (signup, invite, recovery)
+
+```kotlin
+supabaseClient.gotrue.verify(VerifyType.SIGNUP, "token")
+```
+
+#### Import JWT token (auto refresh not available)
+
+```
+supabaseClient.gotrue.importAuthToken("your_token")
+```
+
+#### Logout
+
+supabaseClient.invalidateSession()

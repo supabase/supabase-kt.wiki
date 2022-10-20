@@ -40,6 +40,8 @@ val channel = supabaseClient.realtime.createChannel("#random") {
 channel.join()
 ```
 
+**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin.
+
 ## Usage:
 - [Listening for database changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes)
 - [Broadcast API](https://github.com/supabase-community/supabase-kt/wiki/Broadcast-API)

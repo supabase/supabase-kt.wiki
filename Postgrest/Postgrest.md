@@ -21,6 +21,8 @@ val client = createSupabaseClient {
 }
 ```
 
+**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin.
+
 ## Usage:
 - [Make Database Calls](https://github.com/supabase-community/supabase-kt/wiki/Make-Database-Calls)
 - [Execute database functions](https://github.com/supabase-community/supabase-kt/wiki/Execute-Database-functions)

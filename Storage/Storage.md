@@ -21,6 +21,8 @@ val client = createSupabaseClient {
 }
 ```
 
+**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin.
+
 Features:
 - [Managing buckets](https://github.com/supabase-community/supabase-kt/wiki/Managing-Buckets)
 - [Managing files](https://github.com/supabase-community/supabase-kt/wiki/Managing-files)

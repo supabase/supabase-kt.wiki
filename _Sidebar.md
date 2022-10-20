@@ -1,6 +1,8 @@
 **Core**
 - [Installation](https://github.com/supabase-community/supabase-kt/wiki/Installation)
 - [Getting started](https://github.com/supabase-community/supabase-kt/wiki/Getting-Started)
+- [Logging](https://github.com/supabase-community/supabase-kt/wiki/Loggging)
+- [Creating plugins](https://github.com/supabase-community/supabase-kt/wiki/Creating-Plugins)
 
 **Main Plugins**
 - [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue)

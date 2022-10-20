@@ -17,3 +17,5 @@
 - [PostgREST](https://github.com/supabase-community/supabase-kt/wiki/Postgrest)
   - [Make Database Calls](https://github.com/supabase-community/supabase-kt/wiki/Make-Database-Calls)
   - [Execute database functions](https://github.com/supabase-community/supabase-kt/wiki/Execute-Database-functions)
+- [Storage](https://github.com/supabase-community/supabase-kt/wiki/Storage)
+  - [Managing buckets](https://github.com/supabase-community/supabase-kt/wiki/Managing-Buckets)

@@ -23,3 +23,4 @@ val client = createSupabaseClient {
 
 Features:
 - [Make Database Calls](https://github.com/supabase-community/supabase-kt/wiki/Make-Database-Calls)
+- [Execute database functions](https://github.com/supabase-community/supabase-kt/wiki/Execute-Database-functions)

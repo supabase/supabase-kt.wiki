@@ -54,7 +54,7 @@ suspend fun main() {
 <p>
  <b> When you set the deep link scheme and host in the supabase deeplink plugin and in the android manifest you have to remember to set the additional redirect url in the subabase auth settings. E.g. if you have supabase as your scheme and login as your host set this to the additional redirect url: </b>
 
-![img.png](../images/img.png)
+![img.png](./img.png)
 </p>
 
 <blockquote>

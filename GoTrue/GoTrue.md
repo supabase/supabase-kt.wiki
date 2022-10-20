@@ -20,11 +20,7 @@ val client = createSupabaseClient {
     
 }
 ```
-
-### Features:
-- [Login](https://github.com/supabase-community/supabase-kt/wiki/Login)
-
-### Feature table
+<details><summary>Feature table</summary>
 
 Here you can see the supported features for the corresponding targets:
 
@@ -41,14 +37,12 @@ Here you can see the supported features for the corresponding targets:
 
 Session saving: ✅
 
-#### Sign up with email/phone and password
+</details>
 
-```kotlin
-val result = supabaseClient.gotrue.signUpWith(Email) {
-    email = "example@email.com"
-    password = "12345"
-}
-```
+### Features:
+- [Login](https://github.com/supabase-community/supabase-kt/wiki/Login)
+- [Signup](https://github.com/supabase-community/supabase-kt/wiki/Signup)
+
 
 #### Send otp to phone/email
 
@@ -79,4 +73,6 @@ supabaseClient.gotrue.importAuthToken("your_token")
 
 #### Logout
 
+```kotlin
 supabaseClient.invalidateSession()
+```

@@ -12,5 +12,5 @@
     - [Verifying OTPs](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#verify-token-signup-invite-recovery)
     - [Import custom JWTs](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#import-jwt-token-auto-refresh-not-available)
     - [Logout](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#logout)
-  - [Customizing session saving](https://github.com/supabase-community/supabase-kt/wiki/Session-Saving.md)
+  - [Customizing session saving](https://github.com/supabase-community/supabase-kt/wiki/Session-Saving)
   - [Admin API](https://github.com/supabase-community/supabase-kt/wiki/Admin-API)

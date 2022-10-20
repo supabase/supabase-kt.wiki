@@ -1,5 +1,5 @@
 Welcome to the supabase-kt wiki!
 
-To install supabase-kt see [Installation](./Installation)
+To install supabase-kt see [Installation](https://github.com/supabase-community/supabase-kt/wiki/Installation)
 
-To get started see [Getting started](./Getting Started)
+To get started see [Getting started](https://github.com/supabase-community/supabase-kt/wiki/Getting-Started)

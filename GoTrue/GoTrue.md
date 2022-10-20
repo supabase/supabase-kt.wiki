@@ -20,6 +20,7 @@ val client = createSupabaseClient {
     
 }
 ```
+
 <details><summary>Feature table</summary>
 
 Here you can see the supported features for the corresponding targets:

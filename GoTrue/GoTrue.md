@@ -1,5 +1,3 @@
-# GoTrue
-
 The GoTrue plugin provides a GoTrue API Client using Kotlin Coroutines and DSLs.
 
 ### Installation
@@ -11,6 +9,7 @@ dependencies {
 ```
 
 Features:
+- [Login](https://github.com/supabase-community/supabase-kt/wiki/GoTrue/Login)
 
 ### Feature table
 
@@ -28,35 +27,6 @@ Here you can see the supported features for the corresponding targets:
 ✅ = implemented
 
 Session saving: ✅
-
-
-### Authentication
-
-#### Login with email/phone and password
-
-```kotlin
-supabaseClient.gotrue.loginWith(Email) {
-    email = "example@email.com"
-    password = "12345"
-}
-//with phone:
-supabaseClient.gotrue.loginWith(Phone) {
-    phone = "123456789"
-    password = "12345"
-}
-println(supabaseClient.gotrue.currentAccessToken())
-```
-
-#### Login with OAuth (see platform-specific examples for more information)
-
-```kotlin
-supabaseClient.gotrue.loginWith(Google)
-
-supabaseClient.gotrue.loginWith(Discord)
-
-val customProvider = OAuthProvider("microsoft")
-supabaseClient.gotrue.loginWith(customProvider)
-```
 
 #### Sign up with email/phone and password
 

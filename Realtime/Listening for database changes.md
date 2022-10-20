@@ -1,0 +1,23 @@
+Database changes a received as a [Flow](https://kotlinlang.org/docs/flow.html).
+You can filter which changes you want to receive depending on the action type. \
+Example:
+```kotlin
+val changeFlow: Flow<PostgresAction.Insert> = channel.postgresChangeFlow<PostgresAction.Insert>(schema = "public") {
+    table = "test" //only listen for changes in table "test"
+}
+```
+
+You can also listen for all changes (not just inserts):
+```kotlin
+val changeFlow: Flow<PostgresAction> = channel.postgresChangeFlow<PostgresAction>(schema = "public") {
+    table = "test"
+}
+```
+
+And also restrict the row:
+```kotlin
+val changeFlow: Flow<PostgresAction> = channel.postgresChangeFlow<PostgresAction>(schema = "public") {
+    table = "test"
+    filter = "id=eq.${someId}"
+}
+```

@@ -19,3 +19,7 @@
   - [Execute database functions](https://github.com/supabase-community/supabase-kt/wiki/Execute-Database-functions)
 - [Storage](https://github.com/supabase-community/supabase-kt/wiki/Storage)
   - [Managing buckets](https://github.com/supabase-community/supabase-kt/wiki/Managing-Buckets)
+  - [Managing files](https://github.com/supabase-community/supabase-kt/wiki/Managing-files)
+- [Realtime](https://github.com/supabase-community/supabase-kt/wiki/Realtime)
+  - [Listening for database changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes)
+

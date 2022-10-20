@@ -1,0 +1,45 @@
+The Realtime plugin provides a Realtime API Client using Kotlin Coroutines and DSLs.
+
+### Installation
+
+```kotlin
+dependencies {
+    implementation("io.github.jan-tennert.supabase:realtime-kt:VERSION")
+}
+```
+
+Install plugin in main supabase client. See [Getting started](https://github.com/supabase-community/supabase-kt/wiki/Getting-Started) for more information
+```kotlin
+val client = createSupabaseClient {
+    
+    //...
+    
+    install(Realtime) {
+        // settings
+    }
+    
+}
+```
+
+### Creating a channel:
+
+```kotlin
+val channel = supabaseClient.realtime.createChannel("#random") {
+
+    presence {
+        //presence options
+    }
+
+    broadcast {
+        //broadcast options
+    }
+
+}
+
+//after you called methods like broadcastFlow or postgrestChangeFlow, join the channel:
+channel.join()
+```
+
+Features:
+- [Listening for database changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes)
+

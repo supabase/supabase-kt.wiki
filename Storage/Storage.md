@@ -23,3 +23,4 @@ val client = createSupabaseClient {
 
 Features:
 - [Managing buckets](https://github.com/supabase-community/supabase-kt/wiki/Managing-Buckets)
+- [Managing files](https://github.com/supabase-community/supabase-kt/wiki/Managing-files)

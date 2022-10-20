@@ -69,7 +69,7 @@ class MainActivity : AppCompatActivity() {
         supabaseKey = "your supabase key"
 
         install(GoTrue) {
-            scheme = "supabase"
+            scheme = "supacompose"
             host = "login"
         }
     }

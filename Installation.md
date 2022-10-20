@@ -2,7 +2,7 @@
 
 Newest version: [![Maven Central](https://img.shields.io/maven-central/v/io.github.jan-tennert.supabase/supabase-kt)](https://search.maven.org/search?q=g%3Aio.github.jan-tennert.supabase)
 
-supabase-kt consists of multiple modules. You can install each one independently, but all include the core module (supabase-kt) and you must install the module (Plugin) in your supabase client. See [Getting started](./Getting_Started) for more information
+supabase-kt consists of multiple modules. You can install each one independently, but all include the core module (supabase-kt) and you must install the module (Plugin) in your supabase client. See [Getting started](./Getting Started) for more information
 
 Gradle:
 

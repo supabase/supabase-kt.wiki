@@ -1,8 +1,8 @@
 **Core**
-- [Installation](./Installation)
-- [Getting started](./Getting-Started.md)
+- [Installation](https://github.com/supabase-community/supabase-kt/wiki/Installation)
+- [Getting started](https://github.com/supabase-community/supabase-kt/wiki/Getting-Started)
 
 **Main Plugins**
-- [GoTrue](./GoTrue.md)
+- [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue)
     - [Feature table](/)
     - [Realtime](./Realtime.md)

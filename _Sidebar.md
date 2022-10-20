@@ -24,4 +24,5 @@
   - [Listening for database changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes)
   - [Broadcast API](https://github.com/supabase-community/supabase-kt/wiki/Broadcast-API)
   - [Presence API](https://github.com/supabase-community/supabase-kt/wiki/Presence-API)
+- [Functions](https://github.com/supabase-community/supabase-kt/wiki/Functions)
 

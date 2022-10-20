@@ -40,7 +40,7 @@ Session saving: ✅
 
 </details>
 
-### Features:
+## Usage:
 - Authentication methods
   - [Login](https://github.com/supabase-community/supabase-kt/wiki/Login)
   - [Signup](https://github.com/supabase-community/supabase-kt/wiki/Signup)

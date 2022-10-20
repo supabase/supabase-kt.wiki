@@ -8,7 +8,7 @@ val client = createSupabaseClient(
 )
 ```
 
-Now if you use this, the client can't really do anything, so you need to install the modules (Plugins) you installed:
+Now if you use this, the client can't really do anything, so you need to install the modules (Plugins) you want to use:
 
 For example, you installed the GoTrue module:
 

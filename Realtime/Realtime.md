@@ -42,4 +42,4 @@ channel.join()
 
 Features:
 - [Listening for database changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes)
-
+- [Broadcast API](https://github.com/supabase-community/supabase-kt/wiki/Broadcast-API)

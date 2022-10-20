@@ -6,7 +6,7 @@ client.storage["bucketId"].delete("fileId")
 
 ### More examples:
 
-**Uploading files:**
+**Uploading files**
 
 ```kotlin
 val bucket = client.storage["images"]
@@ -17,7 +17,7 @@ bucket.upload("landscape.png", bytes)
 bucket.upload("landscape.png", File("landscape.png"))
 ```
 
-**Downloading files:**
+**Downloading files**
 
 ```kotlin
 val bytes = bucket.download("landscape.png")

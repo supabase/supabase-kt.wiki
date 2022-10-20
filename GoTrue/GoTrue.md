@@ -40,8 +40,16 @@ Session saving: ✅
 </details>
 
 ### Features:
-- [Login](https://github.com/supabase-community/supabase-kt/wiki/Login)
-- [Signup](https://github.com/supabase-community/supabase-kt/wiki/Signup)
+- Authentication methods
+  - [Login](https://github.com/supabase-community/supabase-kt/wiki/Login)
+  - [Signup](https://github.com/supabase-community/supabase-kt/wiki/Signup)
+  - [Sending OTPs](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#send-otp-to-phoneemail)
+  - [Sending recovery emails](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#send-recovery-email)
+  - [Verifying OTPs](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#verify-token-signup-invite-recovery)
+  - [Import custom JWTs](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#import-jwt-token-auto-refresh-not-available)
+  - [Logout](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#logout)
+- [Customizing session saving](https://github.com/supabase-community/supabase-kt/wiki/Session-Saving.md)
+- [Admin API](https://github.com/supabase-community/supabase-kt/wiki/Admin-API)
 
 
 #### Send otp to phone/email

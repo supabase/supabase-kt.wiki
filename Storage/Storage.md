@@ -21,7 +21,12 @@ val client = createSupabaseClient {
 }
 ```
 
-**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin.
+or create standalone module
+```kotlin
+val storage = standaloneSupabaseModule(Storage, url = "https://your.storage.url.com", apiKey = "your-api-key")
+```
+
+**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin or set the jwtToken property in the module config
 
 Features:
 - [Managing buckets](https://github.com/supabase-community/supabase-kt/wiki/Managing-Buckets)

@@ -21,6 +21,13 @@ val client = createSupabaseClient {
 }
 ```
 
+or create standalone module
+```kotlin
+val realtime = standaloneSupabaseModule(Realtime, url = "wss://your.realtime.url.com", apiKey = "your-api-key")
+```
+
+**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin or set the jwtToken property in the module config
+
 ### Creating a channel:
 
 ```kotlin

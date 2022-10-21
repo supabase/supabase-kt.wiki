@@ -21,7 +21,12 @@ val client = createSupabaseClient {
 }
 ```
 
-**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin.
+or create standalone module
+```kotlin
+val postgrest = standaloneSupabaseModule(Postgrest, url = "https://your.postgrest.url.com", apiKey = "your-api-key")
+```
+
+**Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin or set the jwtToken property in the module config
 
 ## Usage:
 - [Make Database Calls](https://github.com/supabase-community/supabase-kt/wiki/Make-Database-Calls)

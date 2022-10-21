@@ -21,6 +21,11 @@ val client = createSupabaseClient {
 }
 ```
 
+or create standalone module
+```kotlin
+val gotrue = standaloneSupabaseModule(GoTrue, url = "https://your.gotrue.url.com", apiKey = "your-api-key")
+```
+
 <details><summary>Feature table</summary>
 
 Here you can see the supported features for the corresponding targets:

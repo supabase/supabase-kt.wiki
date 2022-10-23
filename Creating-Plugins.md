@@ -37,7 +37,7 @@ class MyPlugin(private val config: MyPlugin.Config): SupabasePlugin {
 Then create an easy to call extension property for accessing the plugin:
 
 ```kotlin
-val SupabaseClient.myplugin get() = pluginManager.getPlugin<MyPlugin>("myplugin")
+val SupabaseClient.myplugin get() = pluginManager.getPlugin(MyPlugin)
 ```
 
 Then you can install it:

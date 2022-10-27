@@ -26,6 +26,11 @@ or create standalone module, if you really only need this Supabase Module
 val realtime = standaloneSupabaseModule(Realtime, url = "wss://your.realtime.url.com", apiKey = "your-api-key")
 ```
 
+Connect to the realtime websocket
+```kotlin
+client.realtime.connect()
+```
+
 **Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin or set the jwtToken property in the module config
 
 ### Creating a channel:

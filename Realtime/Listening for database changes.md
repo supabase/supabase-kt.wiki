@@ -1,3 +1,5 @@
+To receive database changes, make sure you have replication enabled for your table. [Learn more](https://supabase.com/docs/guides/database/replication)
+
 Database changes a received as a [Flow](https://kotlinlang.org/docs/flow.html).
 You can filter which changes you want to receive depending on the action type. \
 Example:

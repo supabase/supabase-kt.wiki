@@ -25,3 +25,5 @@ val changeFlow: Flow<PostgresAction> = channel.postgresChangeFlow<PostgresAction
     filter = "id=eq.${someId}"
 }
 ```
+
+### See [RealtimeDemo](https://github.com/supabase-community/supabase-kt/blob/master/desktopDemo/src/jvmMain/kotlin/RealtimeDemo.kt) for a full example

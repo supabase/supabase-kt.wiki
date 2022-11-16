@@ -21,7 +21,12 @@ val client = createSupabaseClient {
 }
 ```
 
-or create standalone module, if you really only need this Supabase Module
+Access the postgrest Plugin
+```
+client.postgrest
+```
+
+or create standalone module, **if you really only need this Supabase Module**
 ```kotlin
 val postgrest = standaloneSupabaseModule(Postgrest, url = "https://your.postgrest.url.com", apiKey = "your-api-key")
 ```

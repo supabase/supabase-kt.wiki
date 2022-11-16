@@ -21,7 +21,12 @@ val client = createSupabaseClient {
 }
 ```
 
-or create standalone module, if you really only need this Supabase Module
+Access the gotrue Plugin
+```
+client.gotrue
+```
+
+or create standalone module, **if you really only need this Supabase Module**
 ```kotlin
 val gotrue = standaloneSupabaseModule(GoTrue, url = "https://your.gotrue.url.com", apiKey = "your-api-key")
 ```

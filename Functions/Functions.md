@@ -21,7 +21,12 @@ val client = createSupabaseClient {
 }
 ```
 
-or create standalone module, if you really only need this Supabase Module
+Access the functions Plugin
+```
+client.functions
+```
+
+or create standalone module, **if you really only need this Supabase Module**
 ```kotlin
 val functions = standaloneSupabaseModule(Functions, url = "https://your.functions.url.com", apiKey = "your-api-key")
 ```

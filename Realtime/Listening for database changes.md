@@ -28,4 +28,7 @@ val changeFlow: Flow<PostgresAction> = channel.postgresChangeFlow<PostgresAction
 }
 ```
 
+**Note:** supabase-kt uses kotlin.serialization for serialization. Make sure to add @Serializable to your data classes and add the serialization plugin to your gradle plugins.
+Learn more: [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization#introduction-and-references)
+
 ### See [RealtimeDemo](https://github.com/supabase-community/supabase-kt/blob/master/desktopDemo/src/jvmMain/kotlin/RealtimeDemo.kt) for a full example

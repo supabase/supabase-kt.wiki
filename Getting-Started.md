@@ -44,3 +44,6 @@ client.gotrue.loginWith(Email) {
 ```
 
 If you don't have the corresponding plugin installed, calling the extension property will throw an exception.
+
+**Note:** supabase-kt uses kotlin.serialization for serialization. Make sure to add @Serializable to your data classes and add the serialization plugin to your gradle plugins.
+Learn more: [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization#introduction-and-references)

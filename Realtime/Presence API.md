@@ -6,6 +6,9 @@ Let's say we have this data class:
 data class PresenceData(val userId: Int, val username: String)
 ```
 
+**Note:** supabase-kt uses kotlin.serialization for serialization. Make sure to add @Serializable to your data classes and add the serialization plugin to your gradle plugins.
+Learn more: [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization#introduction-and-references)
+
 And we want to know which users are online. We can do this by listening for presences:
 ```kotlin
 val presenceFlow: Flow<PresenceAction> = channel.presenceFlow()

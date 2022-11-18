@@ -9,6 +9,9 @@ Position class:
 data class Position(val x: Int, val y: Int)
 ```
 
+**Note:** supabase-kt uses kotlin.serialization for serialization. Make sure to add @Serializable to your data classes and add the serialization plugin to your gradle plugins.
+Learn more: [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization#introduction-and-references)
+
 **Listen for broadcasts**
 
 ```kotlin

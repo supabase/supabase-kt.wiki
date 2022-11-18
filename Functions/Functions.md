@@ -33,6 +33,9 @@ val functions = standaloneSupabaseModule(Functions, url = "https://your.function
 
 **Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin or set the jwtToken property in the module config
 
+**Note:** supabase-kt uses kotlin.serialization for serialization. Make sure to add @Serializable to your data classes and add the serialization plugin to your gradle plugins.
+Learn more: [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization#introduction-and-references)
+
 ## Usage
 
 #### Executing a function directly

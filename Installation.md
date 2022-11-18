@@ -27,3 +27,11 @@ dependencies {
     implementation("io.ktor:ktor-client-cio:KTOR_VERSION")
 }
 ```
+
+Add [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization#introduction-and-references) to your plugins if you want to use serialization for your classes
+
+```kotlin 
+plugins {
+    id("org.jetbrains.kotlin.plugin.serialization") version KOTLIN_VERSION
+}
+```

@@ -2,7 +2,7 @@ Supabase supports Multi-Factor Authentication (currently only via TOTPs)
 
 MFA Flow:
 
-![img.png](../images/mfa.png)
+![mfa](https://user-images.githubusercontent.com/26686035/208106883-6b19a1c8-7845-40b3-b907-f6f863e51f2d.png)
 
 For more information, see supabase's [blog post](https://supabase.com/blog/mfa-auth-via-rls)
 

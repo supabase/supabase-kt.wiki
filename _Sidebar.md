@@ -16,6 +16,7 @@
     - [Logout](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#logout)
   - [Customizing session saving](https://github.com/supabase-community/supabase-kt/wiki/Session-Saving)
   - [Admin API](https://github.com/supabase-community/supabase-kt/wiki/Admin-API)
+  - [Multi-Factor Authentication API](https://github.com/supabase-community/supabase-kt/wiki/MFA)
 - [PostgREST](https://github.com/supabase-community/supabase-kt/wiki/Postgrest)
   - [Make Database Calls](https://github.com/supabase-community/supabase-kt/wiki/Make-Database-Calls)
   - [Execute database functions](https://github.com/supabase-community/supabase-kt/wiki/Execute-Database-functions)

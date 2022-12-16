@@ -61,6 +61,7 @@ Session saving: ✅
   - [Logout](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#logout)
 - [Customizing session saving](https://github.com/supabase-community/supabase-kt/wiki/Session-Saving)
 - [Admin API](https://github.com/supabase-community/supabase-kt/wiki/Admin-API)
+- [Multi-Factor Authentication API](https://github.com/supabase-community/supabase-kt/wiki/MFA)
 
 
 #### Send otp to phone/email

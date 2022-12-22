@@ -82,7 +82,7 @@ supabaseClient.gotrue.sendRecoveryEmail("example@email.com")
 #### Verify token (signup, invite, recovery)
 
 ```kotlin
-supabaseClient.gotrue.verify(VerifyType.SIGNUP, "token")
+supabaseClient.gotrue.verifyEmailOtp(OtpType.Email.SIGNUP, token = "token", email = "example@email.com")
 ```
 
 #### Import JWT token (auto refresh not available)

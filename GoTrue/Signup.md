@@ -24,4 +24,4 @@ Signup with a provider:
 supabaseClient.gotrue.signUpWith(Google)
 ```
 
---> Works like logging in with a provider
+(Works like logging in with a provider)

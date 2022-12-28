@@ -17,3 +17,11 @@ val result = supabaseClient.gotrue.signUpWith(Phone) {
 }
 println(result.id)
 ```
+
+Signup with a provider:
+
+```kotlin
+supabaseClient.gotrue.signUpWith(Google)
+```
+
+--> Works like logging in with a provider

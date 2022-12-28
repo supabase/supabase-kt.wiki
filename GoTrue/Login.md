@@ -10,7 +10,7 @@ supabaseClient.gotrue.loginWith(Phone) {
     phone = "123456789"
     password = "12345"
 }
-println(supabaseClient.gotrue.currentAccessToken())
+println(supabaseClient.gotrue.currentAccessTokenOrNull())
 ```
 
 <details><summary>OAuth on Desktop</summary>
@@ -142,3 +142,13 @@ client.gotrue.loginWith(Discord)
 </p>
 
 </details>
+
+#### Listen to session changes
+
+To listen to session changes, you can use the `sessionStatus` flow. This flow will emit a new value every time the session changes.
+
+`sessionStatus` can be of type
+- SessionStatus.NotAuthenticated
+- SessionStatus.Authenticated
+- SessionStatus.NetworkError
+- SessionStatus.LoadingFromStorage

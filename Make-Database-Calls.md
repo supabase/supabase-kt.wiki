@@ -7,7 +7,7 @@ data class Message(val text: String, @SerialName("author_id") val authorId: Stri
 
 ```
 
-<b>If you use the syntax with property references the client will automatically look for @SerialName annotiations on your class property and if it has one it will use the value as the column name. (Only JVM)</b>
+<b>If you use the syntax with property references the client will automatically look for @SerialName annotations on your class property and if it has one it will use the value as the column name. (Only JVM)</b>
 
 **Note:** supabase-kt uses kotlin.serialization for serialization. Make sure to add @Serializable to your data classes and add the serialization plugin to your gradle plugins.
 Learn more: [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization#introduction-and-references)

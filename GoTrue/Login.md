@@ -25,21 +25,14 @@ suspend fun main() {
         supabaseUrl = System.getenv("SUPABASE_URL")
         supabaseKey = System.getenv("SUPABASE_KEY")
 
-        install(GoTrue)
-    }
-    client.gotrue.loginWith(Discord) {
-        //optional:
-        onFail = {
-            when (it) {
-                is OAuthFail.Timeout -> {
-                    println("Timeout")
-                }
-            }
+        install(GoTrue) {
+            //as of 0.8.0
+            timeout = 50.seconds
+            htmlTitle = "Supabase"
+            htmlText = "Logged in. You may continue in the app."
         }
-        timeout = 50.seconds
-        htmlTitle = "Supabase"
-        htmlText = "Logged in. You may continue in the app."
     }
+    client.gotrue.loginWith(Discord)
 }
 ```
 

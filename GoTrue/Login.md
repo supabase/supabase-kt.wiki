@@ -21,9 +21,10 @@ println(supabaseClient.gotrue.currentAccessTokenOrNull())
 
 ```kotlin
 suspend fun main() {
-    val client = createSupabaseClient {
-        supabaseUrl = System.getenv("SUPABASE_URL")
+    val client = createSupabaseClient(
+        supabaseUrl = System.getenv("SUPABASE_URL"),
         supabaseKey = System.getenv("SUPABASE_KEY")
+    ) {
 
         install(GoTrue) {
             //as of 0.8.0

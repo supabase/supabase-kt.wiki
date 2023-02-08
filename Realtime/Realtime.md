@@ -57,7 +57,7 @@ val channel = supabaseClient.realtime.createChannel("#random") {
 channel.join()
 ```
 
-### See [demo](https://github.com/supabase-community/supabase-kt/tree/master/demo) for a complete example using realtime
+### See [demo](https://github.com/supabase-community/supabase-kt/tree/master/demos/chat-demo-mpp) for a complete example using realtime
 
 **Note:** To use authentication, you need to install and use the [GoTrue](https://github.com/supabase-community/supabase-kt/wiki/GoTrue) plugin.
 

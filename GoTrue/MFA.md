@@ -86,4 +86,4 @@ And there are also `Flow` variants of these, emitting new values whenever the cu
 
 `MfaApi#loggedInUsingMfaFlow`
 
-To see a full example using Compose for Desktop see [MfaComposeExample](https://github.com/supabase-community/supabase-kt/blob/master/desktopDemo/src/jvmMain/kotlin/MfaComposeExample.kt)
+**Note:** supabase-kt doesn't know when you update 2FA factors on a different platform, so you may need to manually call `GoTrue#retriveUserForCurrentSession(true)` to update the factors locally.

@@ -32,9 +32,9 @@ val result = client.postgrest["messages"]
         isIn("channel_id", listOf("test", "test2"))
         
         //use and + or to combine multiple filters
-        and {
+        or {
             eq("author_id", "someid")
-            or {
+            and {
                 eq("author_id", "someid")
                 neq("text", "This is a text!")
             }

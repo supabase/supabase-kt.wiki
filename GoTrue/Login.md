@@ -143,6 +143,6 @@ To listen to session changes, you can use the `sessionStatus` flow. This flow wi
 
 `sessionStatus` can be of type
 - SessionStatus.NotAuthenticated
-- SessionStatus.Authenticated
+- SessionStatus.Authenticated(session)
 - SessionStatus.NetworkError
 - SessionStatus.LoadingFromStorage

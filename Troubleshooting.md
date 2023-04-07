@@ -1,4 +1,4 @@
-<details><summary><h4>supabase-kt is trying to connect to "localhost"</h4></summary>
+<details><summary>supabase-kt is trying to connect to "localhost"</summary>
 
 If you are on android, make sure you add the following intent:
 ```xml
@@ -9,13 +9,13 @@ Also check if you are using the correct url. If you are using the supabase hoste
 
 </details>
 
-<details><summary><h4>My postgrest select request / bucket list request returns an empty list</h4></summary>
+<details><summary>My postgrest select request / bucket list request returns an empty list</summary>
 
 Make sure you are using the correct table name. Also, if you have RLS enabled, make sure your user has access to the table.
 
 </details>
 
-<details><summary><h4>I get an error when I try to use the realtime plugin: IllegalArgumentException: Engine doesn't support WebSocketCapability</h4></summary>
+<details><summary>I get an error when I try to use the realtime plugin: IllegalArgumentException: Engine doesn't support WebSocketCapability</summary>
 
 Not all Ktor Engines support Websockets. If you are using Android, you can use OkHttp or CIO instead.
 
@@ -23,14 +23,14 @@ Not all Ktor Engines support Websockets. If you are using Android, you can use O
 
 </details>
 
-<details><summary><h4>GoTrue#sessionStatus doesn't change when signing up</h4></summary>
+<details><summary>GoTrue#sessionStatus doesn't change when signing up</summary>
 
 If you don't have autoconfirm enabled, your user has to confirm their email/phone number before they can log in. Once they confirm, the session status will change.
 On android and ios, you can use deeplinking to automatically login when the user clicks on the confirmation link.
 
 </details>
 
-<details><summary><h4>Serializer for Class 'YourClass' not found</h4></summary>
+<details><summary>Serializer for Class 'YourClass' not found</summary>
 
 If you are trying to use a custom class as a parameter in a postgrest request, you have to register a serializer for that class. You can do this by adding the following line to your code:
 

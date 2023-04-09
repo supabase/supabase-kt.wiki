@@ -57,7 +57,7 @@ suspend fun main() {
 ```kotlin
 class MainActivity : AppCompatActivity() {
 
-    val supabaseClient = createSupabaseClient {
+    val supabaseClient = createSupabaseClient(supabaseUrl = "...", supabaseKey = "...") {
 
         supabaseUrl = "your supabase url"
         supabaseKey = "your supabase key"
@@ -117,12 +117,18 @@ class MainActivity : AppCompatActivity() {
 
 </details>
 
+<details><summary>OAuth on IOS</summary>
+
+*TODO* (see [PR](https://github.com/supabase-community/supabase-kt/pull/53) for now)
+
+</details>
+
 <details><summary>OAuth on Web</summary>
 
 <p>
 
 ```kotlin
-val client = createSupabaseClient {
+val client = createSupabaseClient(supabaseUrl = "...", supabaseKey = "...") {
     supabaseUrl = ""
     supabaseKey = ""
 

@@ -10,7 +10,7 @@ dependencies {
 
 Install plugin in main supabase client. See [Getting started](https://github.com/supabase-community/supabase-kt/wiki/Getting-Started) for more information
 ```kotlin
-val client = createSupabaseClient {
+val client = createSupabaseClient( {
     
     //...
     

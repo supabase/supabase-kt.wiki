@@ -42,6 +42,18 @@ val result = client.postgrest["messages"]
 
 println(result.decodeList<Message>())
 ```
+Restrict which columns you want to receive
+```kotlin
+val result = client.postgrest["messages"]
+    .select(Columns.type<Message>()) { //use Columns.type to get all columns of a type's properties
+        Message::authorId eq "someid"
+    }
+//or use Columns.list
+val result = client.postgrest["messages"]
+    .select(Columns.list("text")) { 
+        Message::authorId eq "someid"
+    }
+```
 
 #### Insert
 

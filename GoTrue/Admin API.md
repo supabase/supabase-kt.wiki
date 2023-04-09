@@ -2,7 +2,7 @@
 app.**
 
 ```kotlin
-val client = createSupabaseClient {
+val client = createSupabaseClient(supabaseUrl = "...", supabaseKey = "...") {
     //[...]
 
     install(GoTrue) {

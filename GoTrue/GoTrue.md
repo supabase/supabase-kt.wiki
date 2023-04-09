@@ -10,7 +10,7 @@ dependencies {
 
 Install plugin in main supabase client. See [Getting started](https://github.com/supabase-community/supabase-kt/wiki/Getting-Started) for more information
 ```kotlin
-val client = createSupabaseClient {
+val client = createSupabaseClient(supabaseUrl = "...", supabaseKey = "...") {
     
     //...
     
@@ -39,7 +39,7 @@ Here you can see the supported features for the corresponding targets:
 |---------------|--------------------------------------------------|--------------------------------------------------|--------------------------------------------|--------|--------------------------|
 | Desktop (JVM) | phone, password, oauth2 via callback http server | phone, password, oauth2 via callback http server | only with token                            | ✅      | only token               |
 | Android       | phone, password, oauth2 via deeplinks            | phone, password, oauth2 via deeplinks            | token, url via deeplinks                   | ✅      | token, url via deeplinks |
-| IOS           | 🕐                                               | 🕐                                               | 🕐                                         | 🕐     | 🕐                       |
+| IOS           | phone, password, oauth2 via deeplinks            | phone, password, oauth2 via deeplinks            | token, url via deeplinks                   | ✅      | token, url via deeplinks |
 | Web (JS)      | phone, password, oauth2                          | phone, password, oauth2                          | token, url                                 | ✅      | token, url               |
 
 🕐 = to be implemented \

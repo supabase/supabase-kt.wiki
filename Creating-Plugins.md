@@ -43,7 +43,7 @@ val SupabaseClient.myplugin get() = pluginManager.getPlugin(MyPlugin)
 Then you can install it:
 
 ```kotlin
-val client = createSupabaseClient {
+val client = createSupabaseClient(supabaseUrl = "...", supabaseKey = "...") {
     install(MyPlugin) {
         someSetting = true
     }

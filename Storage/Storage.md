@@ -36,3 +36,4 @@ val storage = standaloneSupabaseModule(Storage, url = "https://your.storage.url.
 Features:
 - [Managing buckets](https://github.com/supabase-community/supabase-kt/wiki/Managing-Buckets)
 - [Managing files](https://github.com/supabase-community/supabase-kt/wiki/Managing-files)
+- [Resumable uploads](https://github.com/supabase-community/supabase-kt/wiki/Resumable-uploads)

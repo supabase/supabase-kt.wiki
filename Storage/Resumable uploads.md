@@ -65,9 +65,9 @@ client.storage["test"].resumable.continuePreviousUploads { source ->
 
 ## Caching
 
-By default, storage-kt uses an in-memory cache for the upload urls. You can customize the cache by changing the resumableCache in the Storage config. Examples:
+By default, storage-kt uses a disk based cache for the upload urls. You can customize the cache by changing the resumableCache in the Storage config. Examples:
 
-**Save location urls to memory (default)**
+**Save location urls to memory**
 ```kotlin
 install(Storage) {
     resumable {
@@ -76,7 +76,7 @@ install(Storage) {
 }
 ```
 
-**Save location urls to disk**
+**Save location urls to disk (default)**
 ```kotlin 
 install(Storage) {
     resumable {

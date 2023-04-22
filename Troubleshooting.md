@@ -43,3 +43,5 @@ data class YourClass(
 ```
 
 </details>
+
+If your problem does not occur here, feel free to create an [issue](https://github.com/supabase-community/supabase-kt/issues/new/choose) or a [discussion](https://github.com/supabase-community/supabase-kt/discussions/new/choose).

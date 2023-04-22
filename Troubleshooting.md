@@ -19,9 +19,9 @@ Make sure you are using the correct table name. Also, if you have RLS enabled, m
 
 <details><summary>I get an error when I try to use the realtime plugin: IllegalArgumentException: Engine doesn't support WebSocketCapability</summary>
 
-Not all Ktor Engines support Websockets. If you are using Android, you can use OkHttp or CIO instead.
+Not all ktor client [engines](https://ktor.io/docs/http-client-engines.html#limitations) support Websockets. If you are using Android, you can use OkHttp or CIO instead.
 
-![engines](https://user-images.githubusercontent.com/26686035/228956561-195ea7ef-a442-4e74-93c7-6aac46c0ef1c.png)
+[![engines](https://user-images.githubusercontent.com/26686035/228956561-195ea7ef-a442-4e74-93c7-6aac46c0ef1c.png)](https://ktor.io/docs/http-client-engines.html#limitations)
 
 </details>
 

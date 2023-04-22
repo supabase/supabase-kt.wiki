@@ -18,7 +18,9 @@ val result = supabaseClient.gotrue.signUpWith(Phone) {
 println(result.id)
 ```
 
-**Note:** By default, when signing up with Email or Phone, the user is not confirmed automatically. The user will receive an email or a text message with a confirmation link or code. You can setup deeplinking for automatic login (see [OAuth for Android/IOS](https://github.com/supabase-community/supabase-kt/wiki/Login)) or verify a confirmation code using [GoTrue#verifyEmailOtp/verifyPhoneOtp](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#verify-token-signup-invite-recovery)
+**Note:** By default, when signing up with Email or Phone, the user is not automatically logged-in. The user will receive an email or a text message with a confirmation link or code. You can setup deeplinking for automatic login (see [OAuth for Android/IOS](https://github.com/supabase-community/supabase-kt/wiki/Login)) or verify a confirmation code using [GoTrue#verifyEmailOtp/verifyPhoneOtp](https://github.com/supabase-community/supabase-kt/wiki/GoTrue#verify-token-signup-invite-recovery)
+
+You can disable this in the supabase auth provider settings.
 
 Signup with a provider:
 

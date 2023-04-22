@@ -1,3 +1,5 @@
+### Frequent problems
+
 <details><summary>supabase-kt is trying to connect to "localhost"</summary>
 
 If you are on android, make sure you add the following intent:
@@ -44,4 +46,4 @@ data class YourClass(
 
 </details>
 
-If your problem does not occur here, feel free to create an [issue](https://github.com/supabase-community/supabase-kt/issues/new/choose) or a [discussion](https://github.com/supabase-community/supabase-kt/discussions/new/choose).
+**If your problem does not occur here, feel free to create an [issue](https://github.com/supabase-community/supabase-kt/issues/new/choose) or a [discussion](https://github.com/supabase-community/supabase-kt/discussions/new/choose).**

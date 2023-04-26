@@ -49,7 +49,7 @@ data class YourClass(
 <details><summary>Deeplinking successfull, but gotrue won't initialize a session</summary>
 
 Make sure you call the `handleDeeplinks` method in your activity/fragment. This method will check if the deeplink is valid and if so, it will initialize a session.
-Also make sure you specified the right **schema** and **host** in the gotrue plugin. If you are using the supabase hosted version, use `https` as the schema and `auth` as the host.
+Also make sure you specified the right **schema** and **host** in the gotrue plugin.
 If that doesn't help, enable logging and check for errors.
 
 </details>

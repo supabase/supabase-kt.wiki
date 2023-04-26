@@ -46,4 +46,18 @@ data class YourClass(
 
 </details>
 
+<details><summary>Deeplinking successfull, but gotrue won't initialize a session</summary>
+
+Make sure you call the `handleDeeplinks` method in your activity/fragment. This method will check if the deeplink is valid and if so, it will initialize a session.
+Also make sure you specified the right **schema** and **host** in the gotrue plugin. If you are using the supabase hosted version, use `https` as the schema and `auth` as the host.
+If that doesn't help, enable logging and check for errors.
+
+</details>
+
+<details><summary>Request failed with TLS sessions are not supported on Native platform</summary>
+
+Assuming you are on the IOS target, try to use the [darwin](https://ktor.io/docs/http-client-engines.html#darwin) ktor client engine.
+
+</details>
+
 **If your problem does not occur here, feel free to create an [issue](https://github.com/supabase-community/supabase-kt/issues/new/choose) or a [discussion](https://github.com/supabase-community/supabase-kt/discussions/new/choose).**

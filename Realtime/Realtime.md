@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 The Realtime plugin provides a Realtime API Client using Kotlin Coroutines and DSLs.
 
 ### Installation

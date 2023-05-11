@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 **For admin methods you need the service role secret which you should never share with anyone nor include it with your
 app.**
 

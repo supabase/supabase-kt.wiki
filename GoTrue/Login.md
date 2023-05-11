@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 #### Login with email/phone and password
 
 ```kotlin

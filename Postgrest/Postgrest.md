@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 The Postgrest plugin provides a Postgrest API Client using Kotlin Coroutines and DSLs.
 
 ### Installation

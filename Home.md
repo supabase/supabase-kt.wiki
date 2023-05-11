@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 Welcome to the supabase-kt wiki!
 
 To install supabase-kt see [Installation](https://github.com/supabase-community/supabase-kt/wiki/Installation)

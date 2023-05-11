@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 The GoTrue plugin provides a GoTrue API Client using Kotlin Coroutines and DSLs.
 
 ### Installation

@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 Managing files within a bucket can be done by using either the from method the get method:
 
 ```kotlin

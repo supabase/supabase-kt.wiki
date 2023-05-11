@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 Supabase supports Multi-Factor Authentication (currently only via TOTPs)
 
 MFA Flow:

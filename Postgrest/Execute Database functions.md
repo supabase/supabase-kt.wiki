@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 Executing database functions is pretty straightforward:
 
 ```kotlin

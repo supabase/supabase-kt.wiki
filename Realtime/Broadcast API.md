@@ -1,3 +1,5 @@
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+
 Like the [Postgrest Changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes) the broadcast messages are also received as a [Flow](https://kotlinlang.org/docs/flow.html).
 
 #### Example:

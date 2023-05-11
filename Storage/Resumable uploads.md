@@ -1,4 +1,4 @@
-# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin/introduction)
 
 storage-kt supports the resumable upload api endpoint out of the box. (Currently under early access, request access in their support)
 

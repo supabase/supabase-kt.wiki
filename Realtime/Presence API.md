@@ -1,4 +1,4 @@
-# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin/introduction)
 
 Like the [Postgrest Changes](https://github.com/supabase-community/supabase-kt/wiki/Listening-for-database-changes) the presences are also received as a [Flow](https://kotlinlang.org/docs/flow.html).
 

@@ -1,4 +1,4 @@
-# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin/introduction)
 
 The Storage plugin provides a Storage API Client using Kotlin Coroutines and DSLs.
 

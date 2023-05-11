@@ -1,4 +1,4 @@
-# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin/introduction)
 
 Independently of which supabase-kt module you installed, all of them include the core module.
 To use one or multiple modules you have to create a supabase client:

@@ -1,4 +1,4 @@
-# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin/introduction)
 
 To receive database changes, make sure you have replication enabled for your table. [Learn more](https://supabase.com/docs/guides/database/replication)
 

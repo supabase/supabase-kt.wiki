@@ -1,4 +1,4 @@
-# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin)
+# Wiki deprecated. Use new [documentation](https://supabase.com/docs/reference/kotlin/introduction)
 
 By default, supabase-kt uses [multiplatform-settings](https://github.com/russhwolf/multiplatform-settings) for session
 saving and uses their default settings location e.g. on Android **PreferenceManager.getDefaultSharedPreferences()**
